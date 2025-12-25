@@ -1,0 +1,310 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+html,body{
+  height: 100%;
+  width: 100%;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 80px;
+    font-size: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(9, 9, 9);
+    color: #ffffff;
+    padding-right: 90px;
+    position: fixed;
+    width: 100%;
+
+}
+
+.nav1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-size: 10px;
+    
+}
+.nav1 h1{
+    font-weight: 100;
+    line-height: 1.2;
+
+}
+.nav1 img{
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+}
+.nav2{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 60px;
+    font-size: 8px;
+    color: #ebebeb;
+
+}
+.nav2 h1{
+    font-weight: 100;
+
+}
+.nav2 img{
+    height: 36px;
+    width: 36px;
+    border-radius: 50%;
+}
+.nav3{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 60px;
+    font-size: 8px;
+    color: #ebebeb;
+    display: none;
+
+}
+.nav3 h1{
+    font-weight: 100;
+
+}
+.nav3 img{
+    height: 36px;
+    width: 36px;
+    border-radius: 50%;
+}
+@media (max-width:600px) {
+    nav{
+    padding: 10px 20px;
+    }
+    .nav1 img{
+        height: 35px;
+        width: 35px;
+    }
+    .nav1 h1{
+        font-size: 13px;
+    }
+    .nav2{
+        display: none;
+    }
+    .nav3{
+        display: flex;
+        gap: 20px;
+    }
+    .nav3 h1{
+        font-size: 19px;
+    }
+}
+main{
+  padding-top: 100px;
+  background-color: rgb(9, 9, 9);
+  height: 100%;
+}
+.section1{
+     display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    color: white;
+    padding: 15px 80px;
+
+}
+.left{
+    width: 40%;
+    font-size: 23px;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.1;
+}
+.left h1{
+    font-weight: 100;
+}
+.section1 .left .tags{
+    padding-top: 25px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 15px;
+    width: 70%;
+    padding-bottom: 50px;
+}
+.section1 .left .tags h4{
+    background: #2b2b2b;;
+    font-weight: 100;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+.section1 .left  h3{
+    font-size: 40px;
+}
+.section1 .left  .money{
+    font-size: 32px;
+    color: rgb(0, 235, 141);
+}
+.section1 .left  .chotamoney{
+     font-size: 22px;
+     text-decoration: line-through;
+     color: #aaa;
+}
+.section1 .left  .gst{
+     font-size: 24px;
+}
+.section1 .left  h5{
+     font-size: 18px;
+     color: rgb(0, 235, 141);
+     margin-top: 5px;
+     margin-bottom: 10px;
+     font-weight: 600;
+}
+.section1 .left .btn{
+    padding-top: 13px;
+    gap: 15px;
+}
+.section1 .left .btn .same{
+    padding: 23px 65px;
+    font-size: 23px;
+    font-weight: 700;
+    color: rgb(240, 240, 240);
+    background-color: rgb(2, 148, 90);
+    border-radius: 10px;
+    border: none;
+    margin-right: 5px;
+    
+}
+.section1 .left .btn #viewsy{
+     background-color: #353535;
+     font-weight: 400;
+}
+.section1 .left  h6{
+     font-size: 18px;
+     padding-top: 17px;
+     font-weight: 100;
+     color: #ebebeb;
+     
+}
+.section1 .left  .limit{
+     
+     color: rgb(0, 235, 141);
+      
+}
+.section1 .right{
+    width: 48%;
+}
+.section1 .right img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    display: block;
+}
+.section1 .right .right-tag{
+    width: 100%;
+    display: flex;
+    background-color: #1c1c1c;
+    flex-wrap: wrap;
+    padding: 50px 17px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-bottom: 20px;
+    border-radius: 5px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+.section1 .right .right-tag h4{
+    padding: 14px 20px;
+    background-color: #101010;
+    border-radius: 5px;
+    width: 45%;
+}
+.section1 .right .right-tag .hinglish{
+    color: rgb(5, 203, 124);
+}
+.section1 .right .right-tag .yes{
+    color: rgb(5, 203, 124);
+}
+.section1 .right .right-tag .mon-sat{
+    color: rgb(5, 203, 124);
+}
+.section1 .right .right-tag .time{
+    font-size: 14px;
+}
+.section1 .right .right-tag .hours{
+    color: rgb(5, 203, 124);
+
+}
+@media (max-width: 768px) {
+
+  main{
+    padding-top: 80px;
+    height: 143%;
+  }
+
+  .section1{
+    flex-direction: column-reverse;
+    padding: 15px 20px;
+    gap: 40px;
+  }
+
+  .section1 .left,
+  .section1 .right{
+    width: 100%;
+  }
+
+  .left{
+    font-size: 18px;
+  }
+
+  .section1 .left h3{
+    font-size: 28px;
+  }
+
+  .section1 .left .money{
+    font-size: 24px;
+  }
+
+  .section1 .left .chotamoney{
+    font-size: 16px;
+  }
+
+  .section1 .left .gst{
+    font-size: 18px;
+  }
+
+  .section1 .left h5,
+  .section1 .left h6{
+    font-size: 15px;
+  }
+
+  .section1 .left .tags{
+    width: 100%;
+    padding-bottom: 30px;
+  }
+
+  .section1 .left .btn{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .section1 .left .btn .same{
+    width: 100%;
+    padding: 16px;
+    font-size: 18px;
+  }
+
+  .section1 .right img{
+    height: auto;
+  }
+
+  .section1 .right .right-tag{
+    padding: 20px;
+    gap: 10px;
+  }
+
+  .section1 .right .right-tag h4{
+    width: 100%;
+    font-size: 14px;
+  }
+}
